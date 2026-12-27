@@ -1,0 +1,4 @@
+# Keep support.html in the repo but do not publish it.
+# Remove this line when the page works again.
+exclude:
+  - support.html
